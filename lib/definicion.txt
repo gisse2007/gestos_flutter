@@ -1,0 +1,16 @@
+permite detectar las acciones realizadas por los usurios en una pantalla tactil
+DRAGS: se refieren a la accion de arrastrar un elemento en la pantalla usando el dedo o el mouse. Flutter proporciona widgets especializados que detectan y gestionan los gestos de arrastre
+
+
+//INPUTS
+TextField(
+    contoller: nombreController, -----> el controller se llama en otra funcion void
+    decoration: InputDecoration,
+    labelText: "ingresar nombre",
+    border: OuLineInputBorder(),
+)
+
+//FORM
+TextFormField(
+    
+)
